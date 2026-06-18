@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rick and Morty</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero">
+
+  <div class="hero-logo">
+    <img src="rickfonte.svg" alt="Rick and Morty">
+  </div>
+
+  <div class="hero-content">
+    <h1>Todos personagens em<br>um só <span>lugar.</span></h1>
+
+    <p>
+      Esta documentação ajudará você a se familiarizar com os recursos da API de Rick e Morty e mostrará como fazer diferentes consultas para que você possa aproveitá-la ao máximo.
+    </p>
+
+    <a class="btn-doc"
+       href="https://rickandmortyapi.com/documentation"
+       target="_blank">
+      Link documentação
+    </a>
+
+    <p class="hero-tagline">Ai sim, Porr#@%&*</p>
+  </div>
+
+  <div class="hero-rick">
+    <img src="rick.svg" alt="Rick Sanchez">
+  </div>
+
+</section>
+
+<section class="section">
+  <h2>Personagens</h2>
+
+  <div id="grid" class="grid"></div>
+</section>
+
+<div class="load-more-wrap">
+  <button id="btnLoad" class="btn-load">
+    carregar mais
+  </button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
